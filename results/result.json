@@ -1,0 +1,17 @@
+{
+ "name": "wsl_irnet",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above the most-frequent-class reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.0926,
+ "chance": 0.0182,
+ "first10_loss": 0.31908,
+ "last10_loss": 0.12312,
+ "gpu_h": 0.013,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 10:36",
+ "notes": "IRNet (Ahn et al. 2019) reduced: class-boundary branch learned from the same seed pairs, affinity = 1 - max boundary on the pair's path (sampled at 3 points), random walk as AffinityNet. Workshop: no displacement field / instance part; pseudo masks: 0.795 of pixels labelled, mIoU on them 0.068; 5027 train / 2981 val frames, 1500 steps (first stage); seed 777"
+}
